@@ -184,6 +184,16 @@
   .card:hover{
     transform:translateY(-4px);
   }
+  .card-photo{
+    background:#fff;
+    border:1px solid var(--line);
+    border-radius:16px;
+    aspect-ratio:4/3;
+    display:flex;align-items:center;justify-content:center;
+    overflow:hidden;
+  }
+  .card-photo img{ width:100%; height:100%; object-fit:contain; display:block; }
+  .card-top.only-price{ justify-content:flex-end; }
   .card-top{
     display:flex;
     align-items:center;
@@ -414,7 +424,7 @@
   <section style="border-top:1px solid var(--line);">
     <div class="section-head">
       <h2>Топ желаний</h2>
-      <div class="count">5 позиций · с ценой и ссылкой</div>
+      <div class="count">7 позиций · с ценой и ссылкой</div>
     </div>
     <p class="intro-note">Нажмите «Забронировать» на подарке — и другие сразу увидят, что его уже выбрали. Передумали — бронь можно снять в любой момент.</p>
 
@@ -530,13 +540,51 @@
         <div class="reserve-badge" hidden></div>
       </div>
 
+      <div class="card" data-gift-id="bdp-page-69">
+        <div class="card-photo"><img src="img/bibliotheque-page-69.jpg" alt="Bibliotheque de Parfum Page 69" loading="lazy"></div>
+        <div class="card-top only-price">
+          <div class="price-tag"><small>цена</small>по ссылке</div>
+        </div>
+        <div>
+          <span class="maker">Bibliotheque de Parfum</span>
+          <h3>Парфюмированная вода «Page 69», 16 мл</h3>
+        </div>
+        <p class="desc">Парфюм в мини-формате 16 мл. Цена и ноты на странице товара в Brocard.</p>
+        <div class="card-actions">
+          <a class="cta" href="https://www.brocard.ua/ua/product/parfumovana-voda-bibliotheque-de-parfum-page-69-16-ml-211163" target="_blank" rel="noopener">
+            Хочу это <svg viewBox="0 0 24 24"><path d="M7 17 17 7M9 7h8v8"/></svg>
+          </a>
+          <button type="button" class="reserve-btn">Забронировать</button>
+        </div>
+        <div class="reserve-badge" hidden></div>
+      </div>
+
+      <div class="card" data-gift-id="apple-usbc-cable">
+        <div class="card-photo"><img src="img/apple-usbc-cable.jpg" alt="Apple USB-C Charge Cable 2 m" loading="lazy"></div>
+        <div class="card-top only-price">
+          <div class="price-tag"><small>цена</small>по ссылке</div>
+        </div>
+        <div>
+          <span class="maker">Apple</span>
+          <h3>Кабель USB-C Charge Cable, 2 м</h3>
+        </div>
+        <p class="desc">Оригинальный кабель зарядки USB-C — USB-C длиной 2 метра.</p>
+        <div class="card-actions">
+          <a class="cta" href="https://rozetka.com.ua/ua/503799374/p503799374/" target="_blank" rel="noopener">
+            Хочу это <svg viewBox="0 0 24 24"><path d="M7 17 17 7M9 7h8v8"/></svg>
+          </a>
+          <button type="button" class="reserve-btn">Забронировать</button>
+        </div>
+        <div class="reserve-badge" hidden></div>
+      </div>
+
     </div>
   </section>
 
   <section>
     <div class="section-head">
       <h2>Или вот эти идеи</h2>
-      <div class="count">9 позиций · детали по ссылке</div>
+      <div class="count">7 позиций · детали по ссылке</div>
     </div>
     <p class="intro-note">Тут я не всё успела красиво описать — цену, размер или вариант смотрите на самой странице по ссылке.</p>
 
@@ -646,36 +694,6 @@
           <img src="img/bertucci-2.jpg" alt="Сумка Bertucci, серебристо-розовый принт" loading="lazy">
           <img src="img/bertucci-3.jpg" alt="Сумка Bertucci, цветочный принт" loading="lazy">
         </div>
-        <div class="idea-actions">
-          <button type="button" class="reserve-btn">Забронировать</button>
-        </div>
-        <div class="reserve-badge" hidden></div>
-      </div>
-
-      <div class="idea-row" data-gift-id="rozetka-2">
-        <a class="idea-main" href="https://rozetka.com.ua/ua/503799374/p503799374/" target="_blank" rel="noopener">
-          <div class="idea-icon"><svg viewBox="0 0 24 24"><path d="M4 8h16v12H4V8Z"/><path d="M4 8 6 4h12l2 4M12 8v12"/></svg></div>
-          <div class="idea-text">
-            <div class="t">Ещё одна находка с Rozetka</div>
-            <div class="d">Цена и детали на странице товара по ссылке</div>
-          </div>
-          <div class="idea-go"><svg viewBox="0 0 24 24"><path d="M7 17 17 7M9 7h8v8"/></svg></div>
-        </a>
-        <div class="idea-actions">
-          <button type="button" class="reserve-btn">Забронировать</button>
-        </div>
-        <div class="reserve-badge" hidden></div>
-      </div>
-
-      <div class="idea-row" data-gift-id="bdp-page-69">
-        <a class="idea-main" href="https://www.brocard.ua/ua/product/parfumovana-voda-bibliotheque-de-parfum-page-69-16-ml-211163" target="_blank" rel="noopener">
-          <div class="idea-icon"><svg viewBox="0 0 24 24"><rect x="6" y="10" width="12" height="11" rx="2.5"/><path d="M10 10V7h4v3M9 4h6v3H9V4Z"/></svg></div>
-          <div class="idea-text">
-            <div class="t">Bibliotheque de Parfum «Page 69», 16 мл</div>
-            <div class="d">Парфюмированная вода, Brocard — цена и ноты на странице товара</div>
-          </div>
-          <div class="idea-go"><svg viewBox="0 0 24 24"><path d="M7 17 17 7M9 7h8v8"/></svg></div>
-        </a>
         <div class="idea-actions">
           <button type="button" class="reserve-btn">Забронировать</button>
         </div>
