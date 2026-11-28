@@ -193,6 +193,8 @@
     overflow:hidden;
   }
   .card-photo img{ width:100%; height:100%; object-fit:contain; display:block; }
+  .card-photo.cover{ aspect-ratio:1/1; }
+  .card-photo.cover img{ object-fit:cover; }
   .card-top.only-price{ justify-content:flex-end; }
   .card-top{
     display:flex;
@@ -425,7 +427,7 @@
   <section style="border-top:1px solid var(--line);">
     <div class="section-head">
       <h2>Топ желаний</h2>
-      <div class="count">9 позиций · с ценой и ссылкой</div>
+      <div class="count">12 позиций · с ценой и ссылкой</div>
     </div>
     <p class="intro-note">Нажмите «Забронировать» на подарке — и другие сразу увидят, что его уже выбрали. Передумали — бронь можно снять в любой момент.</p>
 
@@ -617,32 +619,74 @@
         <div class="reserve-badge" hidden></div>
       </div>
 
+      <div class="card" data-gift-id="rgb-lamp">
+        <div class="card-photo cover"><img src="img/rgb-lamp.jpg" alt="RGB-торшер Global Glass 150 см" loading="lazy"></div>
+        <div class="card-top only-price">
+          <div class="price-tag"><small>цена</small>2070 ₴</div>
+        </div>
+        <div>
+          <span class="maker">Global Glass</span>
+          <h3>RGB-торшер, 150 см</h3>
+        </div>
+        <p class="desc">Напольная лампа с RGB-подсветкой, управление через Wi-Fi пульт. На странице выбран размер 150 см.</p>
+        <div class="card-actions">
+          <a class="cta" href="https://globalglass.in.ua/pidlohovyi-rgb-torsher-lampa-150sm-pratsiuie-vid-power-bank/450/" target="_blank" rel="noopener">
+            Хочу это <svg viewBox="0 0 24 24"><path d="M7 17 17 7M9 7h8v8"/></svg>
+          </a>
+          <button type="button" class="reserve-btn">Забронировать</button>
+        </div>
+        <div class="reserve-badge" hidden></div>
+      </div>
+
+      <div class="card" data-gift-id="bertucci-bag">
+        <div class="card-photo cover"><img src="img/armonelli-bag.jpg" alt="Сумка armonelli.ua с питоновым принтом" loading="lazy"></div>
+        <div class="card-top only-price">
+          <div class="price-tag"><small>цена</small>по ссылке</div>
+        </div>
+        <div>
+          <span class="maker">armonelli.ua</span>
+          <h3>Сумка с питоновым принтом</h3>
+        </div>
+        <p class="desc">Кожаная сумка с ручкой и золотистым замком. Детали и цена в рилсе.</p>
+        <div class="card-actions">
+          <a class="cta" href="https://www.instagram.com/reel/DY5BtWKikIC/" target="_blank" rel="noopener">
+            Хочу это <svg viewBox="0 0 24 24"><path d="M7 17 17 7M9 7h8v8"/></svg>
+          </a>
+          <button type="button" class="reserve-btn">Забронировать</button>
+        </div>
+        <div class="reserve-badge" hidden></div>
+      </div>
+
+      <div class="card" data-gift-id="armonelli-fidela">
+        <div class="card-photo cover"><img src="img/armonelli-fidela.jpg" alt="Сумочка FIDELA armonelli.ua" loading="lazy"></div>
+        <div class="card-top only-price">
+          <div class="price-tag"><small>цена</small>по ссылке</div>
+        </div>
+        <div>
+          <span class="maker">armonelli.ua</span>
+          <h3>Сумочка FIDELA</h3>
+        </div>
+        <p class="desc">Серо-чёрный питон, золотая фурнитура. Детали и цена в рилсе.</p>
+        <div class="card-actions">
+          <a class="cta" href="https://www.instagram.com/reel/DR1sg4yAt94/" target="_blank" rel="noopener">
+            Хочу это <svg viewBox="0 0 24 24"><path d="M7 17 17 7M9 7h8v8"/></svg>
+          </a>
+          <button type="button" class="reserve-btn">Забронировать</button>
+        </div>
+        <div class="reserve-badge" hidden></div>
+      </div>
+
     </div>
   </section>
 
   <section>
     <div class="section-head">
       <h2>Или вот эти идеи</h2>
-      <div class="count">8 позиций · детали по ссылке</div>
+      <div class="count">5 позиций · детали по ссылке</div>
     </div>
     <p class="intro-note">Тут я не всё успела красиво описать — цену, размер или вариант смотрите на самой странице по ссылке.</p>
 
     <div class="idea-list">
-
-      <div class="idea-row" data-gift-id="rgb-lamp">
-        <a class="idea-main" href="https://globalglass.in.ua/pidlohovyi-rgb-torsher-lampa-150sm-pratsiuie-vid-power-bank/450/" target="_blank" rel="noopener">
-          <div class="idea-icon"><svg viewBox="0 0 24 24"><path d="M12 3v3M8 14a4 4 0 1 1 8 0c0 2-1.5 2.5-1.5 4.5h-5C9.5 16.5 8 16 8 14Z"/><path d="M9.5 21h5"/></svg></div>
-          <div class="idea-text">
-            <div class="t">RGB-торшер, 150 см, работает от павербанка</div>
-            <div class="d">Global Glass — цена и цвет подсветки на странице товара</div>
-          </div>
-          <div class="idea-go"><svg viewBox="0 0 24 24"><path d="M7 17 17 7M9 7h8v8"/></svg></div>
-        </a>
-        <div class="idea-actions">
-          <button type="button" class="reserve-btn">Забронировать</button>
-        </div>
-        <div class="reserve-badge" hidden></div>
-      </div>
 
       <div class="idea-row" data-gift-id="rozetka-mystery">
         <a class="idea-main" href="https://rozetka.com.ua/ua/496629364/p496629364/" target="_blank" rel="noopener">
@@ -713,42 +757,6 @@
           </div>
           <div class="idea-go"><svg viewBox="0 0 24 24"><path d="M7 17 17 7M9 7h8v8"/></svg></div>
         </a>
-        <div class="idea-actions">
-          <button type="button" class="reserve-btn">Забронировать</button>
-        </div>
-        <div class="reserve-badge" hidden></div>
-      </div>
-
-      <div class="idea-row" data-gift-id="bertucci-bag">
-        <a class="idea-main" href="https://www.instagram.com/reel/DY5BtWKikIC/" target="_blank" rel="noopener">
-          <div class="idea-icon"><svg viewBox="0 0 24 24"><path d="M4 9h16v11a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V9Z"/><path d="M8 9V6a4 4 0 0 1 8 0v3"/><path d="M4 13h16"/></svg></div>
-          <div class="idea-text">
-            <div class="t">Сумка с питоновым принтом, armonelli.ua</div>
-            <div class="d">Кожаная сумка с ручкой — детали и цена в рилсе 💗</div>
-          </div>
-          <div class="idea-go"><svg viewBox="0 0 24 24"><path d="M7 17 17 7M9 7h8v8"/></svg></div>
-        </a>
-        <div class="idea-photos single">
-          <img src="img/armonelli-bag.jpg" alt="Сумка armonelli.ua с питоновым принтом" loading="lazy">
-        </div>
-        <div class="idea-actions">
-          <button type="button" class="reserve-btn">Забронировать</button>
-        </div>
-        <div class="reserve-badge" hidden></div>
-      </div>
-
-      <div class="idea-row" data-gift-id="armonelli-fidela">
-        <a class="idea-main" href="https://www.instagram.com/reel/DR1sg4yAt94/" target="_blank" rel="noopener">
-          <div class="idea-icon"><svg viewBox="0 0 24 24"><path d="M4 9h16v11a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V9Z"/><path d="M8 9V6a4 4 0 0 1 8 0v3"/><path d="M4 13h16"/></svg></div>
-          <div class="idea-text">
-            <div class="t">Сумочка FIDELA, armonelli.ua</div>
-            <div class="d">Серо-чёрный питон, золотая фурнитура — детали и цена в рилсе 🤍</div>
-          </div>
-          <div class="idea-go"><svg viewBox="0 0 24 24"><path d="M7 17 17 7M9 7h8v8"/></svg></div>
-        </a>
-        <div class="idea-photos single">
-          <img src="img/armonelli-fidela.jpg" alt="Сумочка FIDELA armonelli.ua" loading="lazy">
-        </div>
         <div class="idea-actions">
           <button type="button" class="reserve-btn">Забронировать</button>
         </div>
